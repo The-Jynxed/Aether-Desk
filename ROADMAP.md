@@ -42,6 +42,12 @@ SkyOS's guides also mention two more apps. We have not seen either one, so check
 3. Journal, then achievements, which can read from both
 4. Search, after a speed test decides what is realistic
 
+## Old SkyOS logs
+
+- [x] Copy SkyRewrite journals and SkyCollection logs out of saves ([docs/IMPORT.md](docs/IMPORT.md))
+- [ ] Test the script that reads them (`AED_Import.psc`) in game; so far it only compiles
+- [ ] Show them in our journal and collection screens, merged with new entries
+
 ## Optional browser
 
 The one planned exception to the no-DLL rule. A separate download from this repository, never required
