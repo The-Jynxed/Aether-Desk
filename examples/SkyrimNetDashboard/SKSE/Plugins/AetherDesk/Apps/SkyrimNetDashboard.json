@@ -1,0 +1,8 @@
+{
+  "name": "SkyrimNet Dashboard",
+  "description": "SkyrimNet settings",
+  "home": 1,
+  "sidebar": 1,
+  "event": "AetherDesk_OpenUrl",
+  "argument": "http://127.0.0.1:8080/"
+}

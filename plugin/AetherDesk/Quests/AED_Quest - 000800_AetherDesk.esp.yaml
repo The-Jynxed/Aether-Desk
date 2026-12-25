@@ -1,0 +1,26 @@
+FormKey: 000800:AetherDesk.esp
+EditorID: AED_Quest
+VirtualMachineAdapter:
+  Scripts:
+  - Name: AED_Core
+  - Name: AED_Apps
+  FileName: ''
+  Aliases:
+  - Property:
+      Name: ''
+      Object: 000800:AetherDesk.esp
+      Alias: 0
+    Scripts:
+    - Name: AED_PlayerAlias
+Name:
+  TargetLanguage: English
+  Value: Aether Desk
+Flags:
+- StartGameEnabled
+- RunOnce
+NextAliasID: 1
+Aliases:
+- Name: Player
+  Flags: []
+  ForcedReference: 000014:Skyrim.esm
+  VoiceTypes: Null
