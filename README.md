@@ -3,16 +3,17 @@
 An in-game desktop for Skyrim SE/AE that needs no DLL, and neither do its add-ons. One small JSON
 file gives an add-on a Home tile and a side bar button. See [docs/ADDONS.md](docs/ADDONS.md).
 
-![Aether Desk open in Skyrim](docs/images/first-run.png)
+![Aether Desk open in Skyrim](docs/images/home.png)
 
-**Status: early test version.** The window, Home, side bar and add-on launching work in game.
+**Status: early test version.** The window, Home, side bar, add-on launching, icons and
+settings pages work in game.
 [ROADMAP.md](ROADMAP.md) lists what is planned.
 
 ## Playing
 
 - Requires [SKSE64](https://skse.silverlock.org/) and PapyrusUtil SE, nothing else.
-- F10 opens and closes it. Esc and the Close button also close it.
-- To change the key, edit `openKey` in `SKSE/Plugins/AetherDesk/settings.json` (DirectX scan code).
+- F8 opens and closes it. Esc and the Close button also close it.
+- Change the key, the background and add-on settings on the Settings page.
 
 **If the game sent you here for the browser:** add-ons that open web pages need an optional Aether
 Desk browser. It has not been released yet. It will be a separate download here.

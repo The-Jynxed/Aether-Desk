@@ -4,6 +4,7 @@ VirtualMachineAdapter:
   Scripts:
   - Name: AED_Core
   - Name: AED_Apps
+  - Name: AED_Settings
   FileName: ''
   Aliases:
   - Property:

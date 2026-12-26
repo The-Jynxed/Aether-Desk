@@ -10,10 +10,11 @@ expectations, not tested results, unless marked done.
 ## Core (SkyOS)
 
 - [x] Window, Home tiles, side bar, hotkey, add-ons from one JSON file
-- [ ] More solid background, so game messages don't show through
-- [ ] Add-on icons
+- [x] Solid background, adjustable in the settings
+- [x] Add-on icons: 13 built in, or the add-on's own DDS picture
 - [ ] App list with search
-- [ ] Settings pages for add-ons (SkyViewer): switch, number, text, list, hotkey and action button
+- [x] Settings pages for add-ons (SkyViewer): switch, number, text, list, hotkey and action button
+- [ ] A way to clear an add-on's hotkey, and a warning when a key is already used
 - [ ] Documents (SkyDocuments): text and Markdown should be possible. PDF and HTML need the browser.
 - [ ] Themes (SkyOS has five), fonts, text colour
 - [ ] Controller support
@@ -37,7 +38,7 @@ SkyOS's guides also mention two more apps. We have not seen either one, so check
 
 ## Suggested order
 
-1. Core settings pages, icons and background, because every add-on uses them
+1. Done: core settings pages, icons and background, because every add-on uses them
 2. Pickup notices, then the collection log
 3. Journal, then achievements, which can read from both
 4. Search, after a speed test decides what is realistic

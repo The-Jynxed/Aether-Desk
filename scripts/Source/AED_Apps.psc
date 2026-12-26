@@ -39,6 +39,20 @@ Function Refresh()
     Debug.Trace("[Aether Desk] " + _count + " add-on(s) found")
 EndFunction
 
+string Function FileOf(int index)
+    If index < 0 || index >= _count
+        Return ""
+    EndIf
+    Return _files[index]
+EndFunction
+
+; The add-on's file name without the folder or ".json".
+string Function IdOf(int index)
+    string file = FileOf(index)
+    int start = StringUtil.GetLength(APPS_JSON)
+    Return StringUtil.Substring(file, start, StringUtil.GetLength(file) - start - 5)
+EndFunction
+
 ; Sends every add-on to the window, which draws the tiles and side bar buttons.
 Function SendToWindow()
     If !_loaded
@@ -48,7 +62,7 @@ Function SendToWindow()
     int i = 0
     While i < _count
         string file = _files[i]
-        string[] app = new string[6]
+        string[] app = new string[8]
         app[0] = i as string
         app[1] = JsonUtil.GetPathStringValue(file, ".name")
         app[2] = JsonUtil.GetPathStringValue(file, ".description")
@@ -56,6 +70,8 @@ Function SendToWindow()
         ; Both are on unless the add-on says 0.
         app[4] = JsonUtil.GetPathIntValue(file, ".home", 1) as string
         app[5] = JsonUtil.GetPathIntValue(file, ".sidebar", 1) as string
+        app[6] = ((JsonUtil.PathCount(file, ".settings") > 0) as int) as string
+        app[7] = ((JsonUtil.GetPathStringValue(file, ".event") != "") as int) as string
         UI.InvokeStringA(MENU_NAME, "_root.aedAddApp", app)
         i += 1
     EndWhile

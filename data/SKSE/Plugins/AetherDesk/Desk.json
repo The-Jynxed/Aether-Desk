@@ -1,0 +1,7 @@
+{
+  "name": "Aether Desk",
+  "settings": [
+    { "type": "key", "key": "openKey", "label": "Open Aether Desk", "help": "Also closes it. Esc always closes it.", "default": 66 },
+    { "type": "number", "key": "background", "label": "Background", "help": "At 100, nothing in the game shows through.", "default": 100, "min": 60, "max": 100, "step": 5 }
+  ]
+}
